@@ -17,9 +17,25 @@ es:
   title: Sitio académico de Sebastián Ferrada
   # A key under `params` replaces the WHOLE top-level key of params.yaml on the
   # Spanish site (it is not merged), so each block below repeats every
-  # setting of its English counterpart. Do not override `marketing` here: it
-  # would drop Google Analytics from the Spanish pages.
+  # setting of its English counterpart, and a change there has to be repeated
+  # here. `marketing` carries the Google Analytics id: if it is left out of
+  # this copy, the Spanish pages stop being counted.
   params:
+    marketing:
+      seo:
+        site_type: Person
+        local_business_type: ''
+        org_name: ''
+        description: 'Sebastián Ferrada, Profesor Asistente de la Universidad de Chile. Investigo sobre grafos de conocimiento: su extracción, su gestión y su uso para consultas, navegación y aplicaciones de inteligencia artificial.'
+        twitter: 'wowchemy'
+      analytics:
+        google_analytics: 'G-V9SLQCZ5GJ'
+        baidu_tongji: ''
+        google_tag_manager: ''
+        microsoft_clarity: ''
+      verification:
+        google: ''
+        baidu: ''
     footer:
       copyright:
         notice: '© {year} Sebastián Ferrada. Esta obra está bajo la licencia {license}'

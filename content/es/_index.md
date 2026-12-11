@@ -3,8 +3,6 @@
 # que ser los mismos en los dos archivos: si se agrega o se mueve un bloque
 # en uno, hay que repetirlo en el otro.
 title: Sebastián Ferrada
-# Descripción de la portada para buscadores y redes sociales.
-summary: 'Sebastián Ferrada, Profesor Asistente de la Universidad de Chile. Investigo sobre grafos de conocimiento: su extracción, su gestión y su uso para consultas, navegación y aplicaciones de inteligencia artificial.'
 date: 2022-10-24
 type: landing
 

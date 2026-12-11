@@ -27,3 +27,44 @@
 .press-link + .press-link {
   margin-left: 0.75rem;   /* an item with several links (e.g. Listen + Read) */
 }
+
+/* Navigation bar. The theme shows it as a single row from 992px up, and the
+   Spanish labels are single words that cannot break, so whatever does not
+   fit is pushed off screen. These rules keep the row within the page at
+   every desktop width, in both languages (measured with the menu as of
+   December 2026; a new menu item needs them checked again). */
+@media (min-width: 992px) {
+  #navbar-main .main-menu-item .nav-link {
+    white-space: nowrap;   /* "Self-promotion" used to break in two lines */
+    padding-left: 0.4rem;
+    padding-right: 0.4rem;
+  }
+}
+
+/* Laptop widths: a smaller site title. */
+@media (min-width: 992px) and (max-width: 1439.98px) {
+  #navbar-main .navbar-brand {
+    font-size: 1.1rem;
+    margin-right: 0.5rem;
+  }
+}
+
+/* Narrow desktop widths: no room for the site title next to the menu. The
+   Spanish title and labels are longer, so it goes a bit earlier there. */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  #navbar-main .navbar-brand {
+    display: none;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1279.98px) {
+  html[lang="es"] #navbar-main .navbar-brand {
+    display: none;
+  }
+}
+
+/* Language selector: the dropdown is only as wide as the language names need,
+   instead of Bootstrap's 10rem minimum. */
+.i18n-dropdown .dropdown-menu {
+  min-width: 100%;
+}

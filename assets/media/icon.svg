@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Una S dibujada como grafo: seis nodos unidos por cinco aristas. -->
+  <rect width="512" height="512" rx="112" fill="#1565c0"/>
+  <g transform="translate(256 256) scale(1.1) translate(-256 -256)">
+  <polyline points="366,132 162,132 146,256 366,256 350,380 146,380"
+            fill="none" stroke="#ffffff" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#ffffff">
+    <circle cx="162" cy="132" r="40"/>
+    <circle cx="146" cy="256" r="40"/>
+    <circle cx="366" cy="256" r="40"/>
+    <circle cx="350" cy="380" r="40"/>
+  </g>
+  <g fill="#ffca28" stroke="#ffffff" stroke-width="14">
+    <circle cx="366" cy="132" r="42"/>
+    <circle cx="146" cy="380" r="42"/>
+  </g>
+  </g>
+</svg>

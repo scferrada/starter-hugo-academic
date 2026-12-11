@@ -21,9 +21,6 @@ main:
   - name: Prensa
     url: '#press'
     weight: 65
-  - name: Charlas
-    url: '#talks'
-    weight: 70
   - name: Contacto
     url: '#contact'
     weight: 80

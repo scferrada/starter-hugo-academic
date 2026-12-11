@@ -22,9 +22,6 @@ main:
   - name: Press
     url: '#press'
     weight: 65
-  - name: Talks
-    url: '#talks'
-    weight: 70
   - name: Contact
     url: '#contact'
     weight: 80

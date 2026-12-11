@@ -13,12 +13,14 @@ appearance:
 
 # SEO
 
+# The Spanish site has its own copy of this block in languages.yaml: a change
+# here (the analytics id, for instance) has to be repeated there.
 marketing:
   seo:
     site_type: Person
     local_business_type: ''
     org_name: ''
-    description: 'A highly-customizable Hugo academic resume theme powered by Wowchemy website builder.'
+    description: 'Sebastián Ferrada, Assistant Professor at Universidad de Chile. I research knowledge graphs: their extraction, management, and use for querying, browsing, and AI applications.'
     twitter: 'wowchemy'
   analytics:
     google_analytics: 'G-V9SLQCZ5GJ'
@@ -36,7 +38,7 @@ header:
     enable: true
     align: l
     show_logo: true
-    show_language: true
+    show_language: false
     show_day_night: true
     show_search: true
     highlight_active_link: true

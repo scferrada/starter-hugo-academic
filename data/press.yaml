@@ -1,5 +1,9 @@
 # Press appearances (TV, radio, podcasts, written press). Sorted by date, newest first.
 # `media` is "video", "audio" or "article" and picks the link icon and label.
+# Each item is written in English and carries its Spanish version in an `es:`
+# map, which may override `title`, `outlet` and `text`; whatever it leaves out
+# shows as in English (titles of Chilean outlets are already in Spanish). An
+# item without `es:` shows in English on the Spanish site too, so add both.
 # An item with more than one link uses `links: [{url, media}, ...]` instead of
 # `url` + `media`; each link gets its own icon and label.
 # `month_only: true` prints "Sep 2025" instead of a full date, for print pieces
@@ -13,6 +17,8 @@
   title: "¿Qué es el «neuralese»? La explicación detrás del lenguaje de los agentes de IA"
   outlet: "*Universo al Día*, Radio Universo"
   text: "Radio interview hosted by Octavia Rivas and Iván Núñez on the remarks by Microsoft president Brad Smith about «neuralese», the language AI agents would be starting to use to talk to each other. The link is the station's note, with the audio of the interview."
+  es:
+    text: "Entrevista radial conducida por Octavia Rivas e Iván Núñez sobre los dichos de Brad Smith, presidente de Microsoft, acerca del «neuralese», el lenguaje en que los agentes de IA estarían empezando a comunicarse entre sí. El enlace es la nota de la radio, con el audio de la entrevista."
   media: audio
   url: "https://universo.cl/programas/universo-al-dia/que-es-el-neuralese-la-explicacion-detras-del-lenguaje-de-los-agentes-de-ia/"
 
@@ -20,6 +26,8 @@
   title: "Hackeos con inteligencia artificial"
   outlet: "*Buena Costumbre Prime*, Radio Metropolitan (Concepción)"
   text: "Interview hosted by Mónica Charpentier on AI-powered hacking. The link is the full programme on YouTube; the interview starts at 12:34."
+  es:
+    text: "Entrevista conducida por Mónica Charpentier sobre hackeos con inteligencia artificial. El enlace es el programa completo en YouTube; la entrevista empieza en el minuto 12:34."
   media: video
   url: "https://www.youtube.com/watch?v=ZuQYAhkonO8&t=754s"
 
@@ -27,6 +35,8 @@
   title: "¿Por qué Jensen Huang y Nvidia son tan valiosos?"
   outlet: "*Una Nueva Mañana*, Radio Cooperativa"
   text: "Radio interview hosted by Cecilia Rovaretti and Sebastián Esnaola on Nvidia, Jensen Huang and the AI industry. The audio is the programme's archive stream, where the interview starts at about 11:45; Cooperativa.cl then published a note with the main points."
+  es:
+    text: "Entrevista radial conducida por Cecilia Rovaretti y Sebastián Esnaola sobre Nvidia, Jensen Huang y la industria de la IA. El audio es el archivo del programa, donde la entrevista empieza cerca de las 11:45; después Cooperativa.cl publicó una nota con los puntos principales."
   links:
     - url: "https://infiny.live/player/cooperativa/1795527007"
       media: audio
@@ -37,6 +47,9 @@
   title: "Ciencia de los accidentes y ChatGPT miente"
   outlet: "*All you need is LAB*, TV Usach and Radio Usach"
   text: "Interview hosted by Iván Rimassa, as the second guest of the episode, on knowledge graphs, the Web and generative AI."
+  es:
+    outlet: "*All you need is LAB*, TV Usach y Radio Usach"
+    text: "Entrevista conducida por Iván Rimassa, como segundo invitado del capítulo, sobre grafos de conocimiento, la Web e IA generativa."
   media: video
   url: "https://www.youtube.com/watch?v=YYuI77JTqT0"
 
@@ -44,6 +57,8 @@
   title: "La batalla por los data centers: Chile busca atraer inversión pero enfrenta dos grandes «cuellos de botella»"
   outlet: "*El Dínamo*"
   text: "Feature by Francisco Rosales on Chile's bid to attract data center investment. I commented on Brazil's and Uruguay's incentive regimes, the few permanent jobs data centers create, power transmission, water use, and how Chile can capture local value from them."
+  es:
+    text: "Reportaje de Francisco Rosales sobre la apuesta de Chile por atraer inversión en data centers. Comenté los regímenes de incentivos de Brasil y Uruguay, los pocos empleos permanentes que crean los data centers, la transmisión eléctrica, el uso de agua y cómo Chile puede capturar valor local a partir de ellos."
   media: article
   url: "https://www.eldinamo.cl/reportajes/2026/11/13/la-batalla-por-los-data-centers-chile-busca-atraer-inversion-pero-enfrenta-dos-grandes-cuellos-de-botella/"
 
@@ -51,6 +66,8 @@
   title: "«Las empresas gastan cinco veces más de lo que ganan»: las señales que alimentan el fantasma de una burbuja financiera de la IA"
   outlet: "*Diario y Radio Universidad de Chile*"
   text: "Article by Camilo Vega Martínez on whether the AI spending boom is a financial bubble. I commented on how the industry is betting on revenue that is not yet secured."
+  es:
+    text: "Artículo de Camilo Vega Martínez sobre si el auge del gasto en IA es una burbuja financiera. Comenté cómo la industria está apostando a ingresos que todavía no están asegurados."
   media: article
   url: "https://radio.uchile.cl/2026/10/18/las-empresas-gastan-cinco-veces-mas-de-lo-que-ganan-las-senales-que-alimentan-el-fantasma-de-una-burbuja-financiera-de-la-ia/"
 
@@ -58,6 +75,9 @@
   title: "Inteligencia Artificial"
   outlet: "*localhost:851* podcast (DCC, Universidad de Chile)"
   text: "Episode #07 of the student-run podcast of the Department of Computer Science, a conversation together with Claudia López."
+  es:
+    outlet: "Podcast *localhost:851* (DCC, Universidad de Chile)"
+    text: "Episodio #07 del podcast autogestionado por estudiantes del Departamento de Ciencias de la Computación, una conversación junto a Claudia López."
   media: video
   url: "https://www.youtube.com/watch?v=X6IE1myG8UM"
 
@@ -65,6 +85,8 @@
   title: "Hace falta una regulación porque la IA no lo va a hacer por sí sola"
   outlet: "*La Mañana Informativa*, 24 Horas"
   text: "TV interview hosted by Carla Zunino on the rapid development of AI and the UN's call to regulate it."
+  es:
+    text: "Entrevista en televisión conducida por Carla Zunino sobre el rápido desarrollo de la IA y el llamado de la ONU a regularla."
   media: video
   url: "https://www.24horas.cl/programas/manana-informativa/sebastian-ferrada-academico-de-la-u-de-chile"
 
@@ -72,6 +94,8 @@
   title: "Actualidad en inteligencia artificial"
   outlet: "*Buena Costumbre Prime*, Radio Metropolitan (Concepción)"
   text: "Interview on current affairs in AI, hosted by Mónica Charpentier."
+  es:
+    text: "Entrevista sobre la actualidad en IA, conducida por Mónica Charpentier."
   media: video
   url: "https://www.youtube.com/live/OtDEno5z9HU?si=4SCmcIDyoW7jnqTx"
 
@@ -79,6 +103,8 @@
   title: "Inteligencia artificial: sus beneficios, riesgos y el futuro que ya estamos construyendo"
   outlet: "*La Hora del Taco*, Radio Universo"
   text: "With Carola Varleta and Francesco Gazzella, we discussed Bill Gates' remarks and his concerns about the impact of AI."
+  es:
+    text: "Con Carola Varleta y Francesco Gazzella conversamos sobre los dichos de Bill Gates y su preocupación por el impacto de la IA."
   media: audio
   url: "https://universo.cl/programas/la-hora-del-taco/inteligencia-artificial-sus-beneficios-riesgos-y-el-futuro-que-ya-estamos-construyendo/"
 
@@ -86,6 +112,9 @@
   title: "Especialista U. de Chile explica el consumo de agua de la IA y su riesgo"
   outlet: "Universidad de Chile news (uchile.cl)"
   text: "I explained how AI chatbots use water through data center cooling, and why the risk depends on where data centers are built, what water they use and how much they need per unit of computing."
+  es:
+    outlet: "Noticias de la Universidad de Chile (uchile.cl)"
+    text: "Expliqué cómo los chatbots de IA consumen agua a través de la refrigeración de los data centers, y por qué el riesgo depende de dónde se construyen, qué agua usan y cuánta necesitan por unidad de cómputo."
   media: article
   url: "https://uchile.cl/noticias/243103/especialista-u-de-chile-explica-el-consumo--de-agua-de-la-ia-y-su-riesgo"
 
@@ -93,6 +122,8 @@
   title: "¿Algún día nos reemplazarán las máquinas? Cómo revalorizarse en la era de la IA"
   outlet: "*La Tercera*"
   text: "Written preview of the *A Bordo* episode with Polo Ramírez, on how workers can stay relevant as automation advances."
+  es:
+    text: "Adelanto escrito del episodio de *A Bordo* con Polo Ramírez, sobre cómo los trabajadores pueden mantenerse vigentes a medida que avanza la automatización."
   media: article
   url: "https://www.latercera.com/lt-board/noticia/algun-dia-nos-reemplazaran-las-maquinas-como-revalorizarse-en-la-era-de-la-ia/"
 
@@ -100,6 +131,9 @@
   title: "¿Algún día abogados o médicos serán reemplazados por máquinas?"
   outlet: "*A Bordo* podcast (Radio Runa, La Tercera & Universidad Nacional Andrés Bello)"
   text: "Hosted by Polo Ramírez."
+  es:
+    outlet: "Podcast *A Bordo* (Radio Runa, La Tercera y Universidad Nacional Andrés Bello)"
+    text: "Conducido por Polo Ramírez."
   media: video
   url: "https://www.youtube.com/watch?v=xHQJ2SCC_R0"
 
@@ -107,6 +141,8 @@
   title: "Chatbots religiosos"
   outlet: "*Buena Costumbre Prime*, Radio Metropolitan (Concepción)"
   text: "Interview hosted by Mónica Charpentier."
+  es:
+    text: "Entrevista conducida por Mónica Charpentier."
   media: video
   url: "https://www.youtube.com/live/q8RnMEWDmiU?si=ZwQXoaqNgYRxQ6pv"
 
@@ -115,11 +151,16 @@
   title: "Preguntas Comité asesor de niños, niñas y jóvenes"
   outlet: "*Revista Cambalache* (USACH)"
   text: "Print edition, no. 10, p. 35."
+  es:
+    text: "Edición impresa, n.º 10, p. 35."
   media: article
 
 - date: "2025-08-11"
   title: "Estudiantes del Liceo Mariano Latorre disfrutaron de una salida pedagógica en Campus Beauchef"
   outlet: "Universidad de Chile news (uchile.cl)"
   text: "Students from Liceo Mariano Latorre visited Campus Beauchef through the PACE program and tried out AI language and image models with IDIA."
+  es:
+    outlet: "Noticias de la Universidad de Chile (uchile.cl)"
+    text: "Estudiantes del Liceo Mariano Latorre visitaron el Campus Beauchef a través del programa PACE y probaron modelos de IA de lenguaje y de imágenes junto a IDIA."
   media: article
   url: "https://uchile.cl/noticias/231089/estudiantes-disfrutaron-de-una-salida-pedagogica-en-campus-beauchef"

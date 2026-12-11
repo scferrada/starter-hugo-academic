@@ -19,3 +19,20 @@
   package = "netlify-plugin-hugo-cache-resources"
   [plugins.inputs]
     debug = true
+
+# Tags that were written in Spanish on the English site before the site became
+# bilingual (Dec 2026). They now live on the Spanish site only.
+[[redirects]]
+  from = "/tag/grafos-de-conocimiento/*"
+  to = "/es/tag/grafos-de-conocimiento/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/tag/agentes-de-ia/*"
+  to = "/es/tag/agentes-de-ia/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/tag/divulgacion/*"
+  to = "/es/tag/divulgacion/:splat"
+  status = 301

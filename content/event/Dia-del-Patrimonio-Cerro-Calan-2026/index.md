@@ -6,7 +6,7 @@ event_url: "https://ingenieria.uchile.cl/noticias/240282/dia-del-patrimonio-en-c
 
 location: "Observatorio Astronómico Nacional, Cerro Calán, Santiago, Chile"
 
-abstract: "Charla de divulgación para el público general del Día del Patrimonio, sobre el rol de las personas en un mundo cada vez más poblado por agentes de inteligencia artificial y gemelos digitales."
+abstract: "Outreach talk for the general public at Chile's Heritage Day (Día del Patrimonio), on the role of people in a world increasingly populated by AI agents and digital twins."
 
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.
@@ -18,7 +18,7 @@ all_day: true
 publishDate: '2026-05-31T00:00:00Z'
 
 authors: [admin]
-tags: ['Divulgación', 'Agentes de IA']
+tags: ['Outreach', 'AI Agents']
 
 # Is this a featured talk? (true/false)
 featured: false

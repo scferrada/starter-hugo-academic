@@ -6,7 +6,7 @@ event_url: https://sicss.io/2023/chile/
 
 location: Campus San Joaquín, PUC Chile.
 
-abstract: 'Los grafos de conocimiento (GCs) han ido ganando popularidad tanto en la industria, como en la academia. En esta charla, además de introducir el concepto y los modelos de GC, se presentan diferentes temas de aplicación e investigación sobre GCs. Estos temas incluyen: Consulta, Razonamiento, Contexto y Veracidad de los Datos, y Aprendizaje de Máquinas. Tras la charla hay un taller para aprender a extraer datos desde Wikidata (clic en el botón "Code" para ver un colab/notebook con las consultas).'
+abstract: "Knowledge graphs (KGs) have been gaining popularity in both industry and academia. Besides introducing the concept and the models of KGs, this talk presents different application and research topics around them: querying, reasoning, context and veracity of data, and machine learning. The talk is followed by a hands-on workshop on extracting data from Wikidata (click the \"Code\" button to see a Colab notebook with the queries)."
 
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.
@@ -18,7 +18,7 @@ all_day: false
 publishDate: '2023-06-18T00:00:00Z'
 
 authors: [admin]
-tags: ['Grafos de Conocimiento', 'Wikidata']
+tags: ['Knowledge Graphs', 'Wikidata']
 
 # Is this a featured talk? (true/false)
 featured: false

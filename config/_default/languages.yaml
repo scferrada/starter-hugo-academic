@@ -1,22 +1,34 @@
 # Languages
-#   Create a section for each of your site's languages.
+#   English is the default and is served at the site root; Spanish is served
+#   under /es/. English content is in content/ and Spanish in content/es/ (see
+#   the mounts in config.yaml for how Spanish falls back to English).
 #   Documentation: https://wowchemy.com/docs/guide/language/
 
-# Default language
 en:
   languageCode: en-us
-  # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
-  #contentDir: content/en
+  languageName: English
+  weight: 1
+  title: Sebastián Ferrada's Academic Site
 
-# Uncomment the lines below to configure your website in a second language.
-#zh:
-#  languageCode: zh-Hans
-#  contentDir: content/zh
-#  title: Chinese website title...
-#  params:
-#    description: Site description in Chinese...
-#  menu:
-#    main:
-#      - name: 传
-#        url: '#about'
-#        weight: 1
+es:
+  languageCode: es
+  languageName: Español
+  weight: 2
+  title: Sitio académico de Sebastián Ferrada
+  # A key under `params` replaces the WHOLE top-level key of params.yaml on the
+  # Spanish site (it is not merged), so each block below repeats every
+  # setting of its English counterpart. Do not override `marketing` here: it
+  # would drop Google Analytics from the Spanish pages.
+  params:
+    footer:
+      copyright:
+        notice: '© {year} Sebastián Ferrada. Esta obra está bajo la licencia {license}'
+        license:
+          enable: true
+          allow_derivatives: false
+          share_alike: true
+          allow_commercial: false
+    locale:
+      date_format: '2 Jan 2006'
+      time_format: '15:04'
+      address_format: en-us

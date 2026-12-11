@@ -1,0 +1,36 @@
+# Textos de las plantillas propias del sitio (listas de noticias y de prensa).
+# Los del tema vienen de Wowchemy; un id definido aquí reemplaza al del tema.
+- id: see_all_news
+  translation: Ver todas las noticias
+- id: see_all_press
+  translation: Ver todas las apariciones en prensa
+- id: press_watch
+  translation: Ver
+- id: press_listen
+  translation: Escuchar
+- id: press_read
+  translation: Leer
+
+# Ajustes a la traducción al español que trae el tema.
+- id: btn_video
+  translation: Video
+- id: btn_code
+  translation: Código
+- id: btn_poster
+  translation: Póster
+- id: btn_copied
+  translation: Copiado
+- id: location
+  translation: Lugar
+- id: talks
+  translation: Charlas
+- id: more_talks
+  translation: Más charlas
+- id: posts
+  translation: Entradas
+- id: more_posts
+  translation: Más entradas
+- id: contact_email
+  translation: Correo
+- id: published_with
+  translation: Publicado con {wowchemy}, el creador de sitios web gratuito y de {repo_link}código abierto{/repo_link}.

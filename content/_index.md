@@ -1,5 +1,7 @@
 ---
 # Leave the homepage title empty to use the site title
+# The Spanish home page is content/es/_index.md. Blocks and their order must
+# match in both files: a block added or moved here has to be repeated there.
 title: Sebastián Ferrada
 date: 2022-10-24
 type: landing

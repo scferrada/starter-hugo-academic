@@ -6,7 +6,7 @@ event_url: "https://idia.uchile.cl/2025/11/investigacion-y-responsabilidad-en-ia
 
 location: "Universidad de los Andes, Santiago, Chile"
 
-abstract: "Tutorial invitado sobre cómo los grafos pueden integrarse con modelos de lenguaje para mejorar la precisión, el razonamiento y la contextualización en sistemas de pregunta-respuesta y agentes inteligentes. Se abordan tanto los fundamentos teóricos de Graph-RAG como aplicaciones prácticas."
+abstract: "Invited tutorial on how graphs can be integrated with language models to improve accuracy, reasoning and contextualization in question-answering systems and intelligent agents. It covers both the theoretical foundations of Graph-RAG and practical applications."
 
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.
@@ -18,7 +18,7 @@ all_day: false
 publishDate: '2025-11-27T00:00:00Z'
 
 authors: [admin]
-tags: ['GraphRAG', 'Grafos de Conocimiento']
+tags: ['GraphRAG', 'Knowledge Graphs']
 
 # Is this a featured talk? (true/false)
 featured: false

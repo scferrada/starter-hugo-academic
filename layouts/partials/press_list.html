@@ -1,22 +1,31 @@
+{{/* A press item is written in English; an `es:` map inside it overrides
+     `title`, `outlet` and `text` on the Spanish site. Without it, the English
+     shows. */}}
 {{ $limit := .limit | default 9999 }}
 {{ $press := sort site.Data.press "date" "desc" }}
+{{ $lang := site.Language.Lang }}
+{{ $fmt_full := site.Params.locale.date_format | default "Jan 2, 2006" }}
 <div class="news-list press-list">
   {{ range first $limit $press }}
   {{ $media := .media | default "video" }}
-  {{ $fmt := "Jan 2, 2006" }}{{ if .month_only }}{{ $fmt = "Jan 2006" }}{{ end }}
+  {{ $fmt := $fmt_full }}{{ if .month_only }}{{ $fmt = "Jan 2006" }}{{ end }}
+  {{ $tr := index . $lang | default dict }}
+  {{ $title := $tr.title | default .title }}
+  {{ $outlet := $tr.outlet | default .outlet }}
+  {{ $text := $tr.text | default .text }}
   {{/* One link via `url` + `media`, or several via `links: [{url, media}]`. */}}
   {{ $links := slice }}
   {{ with .links }}{{ $links = . }}{{ else }}{{ with .url }}{{ $links = slice (dict "url" . "media" $media) }}{{ end }}{{ end }}
   <div class="news-item press-item">
-    <span class="news-date">{{ (time .date).Format $fmt }}</span>
+    <span class="news-date">{{ time.Format $fmt .date }}</span>
     <span class="news-text">
-      <strong>{{ .title }}</strong>{{ with .outlet }} — {{ . | markdownify }}.{{ end }}
-      {{ with .text }}{{ . | markdownify }}{{ end }}
+      <strong>{{ $title }}</strong>{{ with $outlet }} — {{ . | markdownify }}.{{ end }}
+      {{ with $text }}{{ . | markdownify }}{{ end }}
       {{ range $links }}
       {{ $m := .media | default "video" }}
       <a class="press-link" href="{{ .url }}" target="_blank" rel="noopener">
         <i class="fas {{ if eq $m "audio" }}fa-headphones{{ else if eq $m "article" }}fa-newspaper{{ else }}fa-play-circle{{ end }}"></i>
-        {{ if eq $m "audio" }}Listen{{ else if eq $m "article" }}Read{{ else }}Watch{{ end }}
+        {{ if eq $m "audio" }}{{ i18n "press_listen" }}{{ else if eq $m "article" }}{{ i18n "press_read" }}{{ else }}{{ i18n "press_watch" }}{{ end }}
       </a>
       {{ end }}
     </span>

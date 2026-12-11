@@ -1,3 +1,23 @@
+# sferrada.com
+
+Source of [sferrada.com](https://sferrada.com), built with Hugo 0.111.3 (extended) and deployed by Netlify from `main`. The rest of this file, below the next heading, is the README of the template the site started from.
+
+## Languages
+
+The site is in English (at `/`) and Spanish (at `/es/`). The globe in the navigation bar switches between them.
+
+| What | Where | How Spanish is added |
+|---|---|---|
+| Pages (talks, projects, awards, section titles, home page, profile) | English in `content/…`, Spanish in `content/es/…` | A file at the same path under `content/es/` (for `content/event/X/index.md`, that is `content/es/event/X/index.md`). Images and other files in the folder are inherited from the English one. |
+| News and press lists | `data/news.yaml`, `data/press.yaml` | An `es:` map inside each item (see the header of each file). |
+| Navigation menu | `config/_default/menus.en.yaml`, `menus.es.yaml` | One file per language. |
+| Interface strings | `i18n/en.yaml`, `i18n/es.yaml` | Same id in both files; the rest comes from the theme. |
+| Site title, footer, date format | `config/_default/languages.yaml` | Read the warning in that file before overriding more settings. |
+
+**Anything without a Spanish version shows in English on the Spanish site**, so nothing disappears from `/es/` when only the English is written. Publications and blog posts are kept in a single version on purpose: publications in English, posts in the language they were written in.
+
+A talk keeps its title in the language it was given in; its abstract, tags and link labels are translated. The two home pages (`content/_index.md` and `content/es/_index.md`) must list the same blocks in the same order.
+
 # [Hugo Academic Theme](https://github.com/wowchemy/starter-hugo-academic)
 
 [![Screenshot](./preview.png)](https://wowchemy.com/hugo-themes/)

@@ -5,7 +5,7 @@
   <div class="col-12 col-lg-8">
     {{ partial "news_list.html" (dict "limit" 10) }}
     <p class="news-more">
-      <a href="{{ "news/" | relURL }}">See all news →</a>
+      <a href="{{ "news/" | relLangURL }}">{{ i18n "see_all_news" }} →</a>
     </p>
   </div>
 </div>

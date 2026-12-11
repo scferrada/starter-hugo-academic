@@ -20,6 +20,31 @@ removePathAccents: true
 ############################
 
 module:
+  # English lives in content/ and Spanish in content/es/, mirroring the same
+  # paths. The third mount is the fallback: a page with no Spanish version is
+  # served in English on the Spanish site too, so content/es only holds what
+  # is actually translated. Order matters: content/es must come before the
+  # fallback. English stays at the top of content/ (and not in content/en)
+  # so that the paths the CMS at /admin writes to remain valid.
+  mounts:
+    - source: content
+      target: content
+      lang: en
+      excludeFiles: es/**
+    - source: content/es
+      target: content
+      lang: es
+    - source: content
+      target: content
+      lang: es
+      excludeFiles: es/**
+    # Static files are not duplicated per language, but the theme prefixes the
+    # menu and profile links with /es/ on the Spanish site. Declaring a static
+    # mount drops Hugo's default one, so it is listed again first.
+    - source: static
+      target: static
+    - source: static/uploads
+      target: static/es/uploads
   imports:
     - path: github.com/wowchemy/wowchemy-hugo-themes/modules/wowchemy-plugin-netlify-cms
     - path: github.com/wowchemy/wowchemy-hugo-themes/modules/wowchemy-plugin-netlify

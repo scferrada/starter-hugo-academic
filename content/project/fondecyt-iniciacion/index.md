@@ -1,6 +1,6 @@
 ---
 title: Knowledge Graph Extraction from Tabular Sources
-summary: Fondecyt Iniciación 2025, financiado por ANID.
+summary: Fondecyt Iniciación 2025, funded by ANID.
 tags:
   - Graph Databases
   - Database Interoperability
@@ -15,18 +15,18 @@ image:
   focal_point: Smart
 ---
 
-En este proyecto Fondecyt se sentarán las bases para interpretar y explotar datos que están alojados en bases de datos relacionales como si fueran grafos de conocimiento. El proyecto no solo tiene como objetivo generar un mapeo físico y virtual de una base de datos relacional hacia un grafo de conocimiento, sino que también incluye estudiar cómo optimizar los sistemas gestores de bases de datos relacionales para que puedan, de manera eficiente, ejecutar consultas analíticas de manera nativa, como lo son el cálculo de caminos, conectividad, comunidades y centralidad.
+This Fondecyt project lays the groundwork for interpreting and exploiting data stored in relational databases as if they were knowledge graphs. The project aims not only to produce a physical and a virtual mapping from a relational database to a knowledge graph, but also to study how to optimize relational database management systems so that they can efficiently run analytical queries natively, such as computing paths, connectivity, communities and centrality.
 
-El proyecto estará vigente hasta marzo de 2028 y contempla el desarrollo de las siguientes tesis de magister, las cuales contarán con financiamiento a acordar con cada estudiante. Todas las tesis pueden desembocar en una o más publicaciones, en donde la estudiante tendrá el apoyo financiero para viajar a presentar su propio trabajo.
+The project runs until March 2028 and includes the following master's theses, which come with funding to be agreed with each student. Every thesis can lead to one or more publications, and the student will have financial support to travel and present their own work.
 
-Los temas a ejecutar son los siguientes:
+The topics are the following:
 
-- **Definición e implementación de operadores de similitud sobre GQL**: Esta tesis busca integrar operaciones basadas en similitud en el nuevo lenguaje estandar de consulta de grafos GQL. Se requiere extender la sintaxis y semántica del lenguaje para definir operadores físicos y lógicos de búsqueda por similitud, similarity join y clustering. Además se espera desarrollar heurísticas de optimización para consultas que utilicen dichos operadores.
+- **Definition and Implementation of Similarity Operators over GQL**: This thesis seeks to integrate similarity-based operations into GQL, the new standard graph query language. It requires extending the syntax and semantics of the language to define physical and logical operators for similarity search, similarity join and clustering. It is also expected to develop optimization heuristics for queries that use these operators.
 
-- **Traducción Automática de Consultas GQL a SQL**:  Dada una función de mapeo de bases de datos relacionales a grafos de propiedades, este tema de tesis busca desarrollar un algoritmo correcto de traducción de consultas GQL intencionadas para el grafo de propiedades a consultas SQL equivalentes que se ejecuten directamente sobre la base de datos relacional. El algoritmo de traducción se espera que reconozca todas las posibilidades de optimizar la consulta de salida, tanto en términos de tiempo de ejecución, como de verbosidad. Primeramente, se espera traducir consultas que contengan patrones de grafos y algunos operadores relacionales.
+- **Automatic Translation of GQL Queries to SQL**: Given a mapping function from relational databases to property graphs, this thesis topic seeks to develop a correct algorithm that translates GQL queries written for the property graph into equivalent SQL queries that run directly on the relational database. The translation algorithm is expected to recognize every opportunity to optimize the output query, both in execution time and in verbosity. As a first step, it is expected to translate queries containing graph patterns and some relational operators.
 
-- **Ejecución Eficiente de Consultas Navegacionales en SQL**: Una componente crucial que distingue las bases de datos de grafo de las relacionales, es la posibilidad de realizar consultas navegacionales sobre los datos (RPQs). Esta tesis busca recopilar la literatura actual e implementar y evaluar métodos para la evaluación eficiente de este tipo de consultas sobre un sistema gestor de bases de datos relacional de código libre.
+- **Efficient Execution of Navigational Queries in SQL**: A crucial component that sets graph databases apart from relational ones is the ability to run navigational queries over the data (RPQs). This thesis seeks to survey the current literature and to implement and evaluate methods for efficiently evaluating this kind of query on an open-source relational database management system.
 
-- **Ejecución Eficiente de Consultas Analíticas de Grafos en SQL**: Esta tesis busca diseñar e implementar algoritmos eficientes para evaluar consultas analíticas de grafos en sistemas gestores de bases de datos relacionales. Las consultas analíticas incluyen la detección de comunidades, el cálculo de medidas de similitud, entre otras.
+- **Efficient Execution of Graph Analytics Queries in SQL**: This thesis seeks to design and implement efficient algorithms for evaluating graph analytics queries in relational database management systems. Analytical queries include community detection and the computation of similarity measures, among others.
 
-- **Diseño de Algoritmos Eficientes para Evaluar Consultas Recursivas en SQL y GQL**: La gran mayoría de las consultas de grafos requieren utilizar los operadores físicos que implementan la recursión en SQL. La recursión es reconocidamente ineficiente en todos los sistemas gestores de bases de datos. Esta tesis busca producir un benchmark de diferentes alternativas para ejecutar consultas recursivas y determinar en qué casos es más conveniente utilizar una u otra. También se busca identificar los cuellos de botella existentes y encontrar formas innovadoras de removerlos.
+- **Design of Efficient Algorithms for Evaluating Recursive Queries in SQL and GQL**: The vast majority of graph queries need the physical operators that implement recursion in SQL. Recursion is known to be inefficient in every database management system. This thesis seeks to produce a benchmark of different alternatives for running recursive queries and to determine in which cases each one is preferable. It also seeks to identify the existing bottlenecks and find innovative ways to remove them.

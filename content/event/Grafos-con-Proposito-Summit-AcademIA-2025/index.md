@@ -6,7 +6,7 @@ event_url: "https://idia.uchile.cl/2025/09/estudiantes-academicos-y-emprendedore
 
 location: "Facultad de Ciencias Físicas y Matemáticas, Universidad de Chile, Santiago, Chile"
 
-abstract: "Keynote sobre el uso de grafos como herramienta para modelar y analizar fenómenos del mundo real, con aplicaciones en cultura, sociedad y educación."
+abstract: "Keynote on the use of graphs as a tool to model and analyze real-world phenomena, with applications in culture, society and education."
 
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.
@@ -18,7 +18,7 @@ all_day: true
 publishDate: '2025-08-26T00:00:00Z'
 
 authors: [admin]
-tags: ['Keynote', 'Grafos de Conocimiento']
+tags: ['Keynote', 'Knowledge Graphs']
 
 # Is this a featured talk? (true/false)
 featured: false

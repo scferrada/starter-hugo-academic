@@ -1,10 +1,17 @@
+{{/* A news item is written in English; an `es:` map inside it overrides
+     `title` and `text` on the Spanish site. Without it, the English shows. */}}
 {{ $limit := .limit | default 9999 }}
 {{ $news := sort site.Data.news "date" "desc" }}
+{{ $lang := site.Language.Lang }}
+{{ $fmt := site.Params.locale.date_format | default "Jan 2, 2006" }}
 <div class="news-list">
   {{ range first $limit $news }}
+  {{ $tr := index . $lang | default dict }}
+  {{ $title := $tr.title | default .title }}
+  {{ $text := $tr.text | default .text }}
   <div class="news-item">
-    <span class="news-date">{{ (time .date).Format "Jan 2, 2006" }}</span>
-    <span class="news-text"><strong>{{ .title }}</strong>{{ with .text }} — {{ . | markdownify }}{{ end }}</span>
+    <span class="news-date">{{ time.Format $fmt .date }}</span>
+    <span class="news-text"><strong>{{ $title }}</strong>{{ with $text }} — {{ . | markdownify }}{{ end }}</span>
   </div>
   {{ end }}
 </div>

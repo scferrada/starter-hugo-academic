@@ -6,8 +6,7 @@ event_url: https://idia.uchile.cl/2024/04/charla-de-investigacion-20-mirando-el-
 
 location: OpenBeauchef, Beauchef 851, Santiago, Chile
 
-abstract: 'Los grafos son una manera versátil de modelar el conocimiento humano. Están compuestos por afirmaciones que se saben verdaderas sobre el mundo. Los grafos además nos permiten explorar conexiones entre entidades, las cuales no son evidentes a simple vista y que son difíciles de obtener con otros medios. Además, los grafos nos ofrecen una gran flexibilidad, permitiéndonos tener datos sobre cualquier dominio y datos incompletos coexistiendo en la misma base de datos.
-Sin embargo, los grafos se quedan atrás en términos de capturar la realidad del mundo que nos rodea, el cual es imperfecto, desordenado y es difícil poner a los usuarios de acuerdo. En esta charla, vamos a discutir técnicas y herramientas que nos permiten capitalizar de todos los beneficios de los grafos, pero tomando en cuenta el estado natural de los datos, para sacar el máximo provecho posible de ellos.'
+abstract: "Graphs are a versatile way to model human knowledge. They are made of statements known to be true about the world. Graphs also let us explore connections between entities that are not evident at first sight and that are hard to obtain by other means. Moreover, graphs offer great flexibility, letting data about any domain, as well as incomplete data, coexist in the same database. However, graphs fall short when it comes to capturing the reality of the world around us, which is imperfect and messy, and where it is hard to get users to agree. In this talk, we discuss techniques and tools that let us capitalize on all the benefits of graphs while taking into account the natural state of data, to get the most out of them."
 
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.
@@ -19,7 +18,7 @@ all_day: false
 publishDate: '2024-04-11T00:00:00Z'
 
 authors: [admin]
-tags: ['Grafos de Conocimiento', 'Wikidata']
+tags: ['Knowledge Graphs', 'Wikidata']
 
 # Is this a featured talk? (true/false)
 featured: true

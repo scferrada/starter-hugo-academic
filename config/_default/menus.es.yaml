@@ -1,0 +1,34 @@
+# Menú de navegación del sitio en español (el inglés está en menus.en.yaml).
+#   Los enlaces con `#` apuntan a los bloques de la portada por su `id`.
+#   `weight` define el orden.
+
+main:
+  - name: Inicio
+    url: '#about'
+    weight: 10
+  - name: Publicaciones
+    url: '#featured'
+    weight: 20
+  - name: Proyectos
+    url: '#project'
+    weight: 40
+  - name: Autopromoción
+    url: '#promotion'
+    weight: 50
+  - name: Noticias
+    url: '#news'
+    weight: 60
+  - name: Prensa
+    url: '#press'
+    weight: 65
+  - name: Charlas
+    url: '#talks'
+    weight: 70
+  - name: Contacto
+    url: '#contact'
+    weight: 80
+  # El tema antepone /es/ a este enlace; static/uploads también se publica
+  # bajo /es/uploads (ver los mounts de config.yaml), así que resuelve.
+  - name: CV
+    url: uploads/resume.pdf
+    weight: 90

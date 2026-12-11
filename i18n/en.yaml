@@ -1,0 +1,12 @@
+# Strings of this site's own templates (news and press lists). The theme's own
+# strings come from Wowchemy; an id defined here overrides the theme's.
+- id: see_all_news
+  translation: See all news
+- id: see_all_press
+  translation: See all press appearances
+- id: press_watch
+  translation: Watch
+- id: press_listen
+  translation: Listen
+- id: press_read
+  translation: Read

@@ -1,30 +1,60 @@
+# News items, newest first. Each item is written in English (`title`, `text`)
+# and carries its Spanish version in an `es:` map with the same two keys. An
+# item without `es:` shows in English on the Spanish site too, so add both
+# when adding news.
+
 - date: "2026-09-14"
   title: "Three short papers from my masters students accepted at AMW 2026"
   text: "Together with four of my masters students: Rodrigo Molina, Benito Fuentes, Sebastián Vergara and Valentina Esteban we got three short papers accepted to the 17th Alberto Mendelzon International Workshop on Foundations of Data Management. A nice venue for global top-tier scientific exchange here in Sudamerica. My students will be presenting at the event in Arequipa, Perú in November."
+  es:
+    title: "Tres artículos cortos de mis estudiantes de magíster aceptados en AMW 2026"
+    text: "Junto a cuatro de mis estudiantes de magíster —Rodrigo Molina, Benito Fuentes, Sebastián Vergara y Valentina Esteban— nos aceptaron tres artículos cortos en el 17th Alberto Mendelzon International Workshop on Foundations of Data Management, un muy buen espacio de intercambio científico de primer nivel mundial aquí en Sudamérica. Mis estudiantes van a presentar en el evento en Arequipa, Perú, en noviembre."
+
 - date: "2026-08-21"
   title: "Short paper accepted at the DMKG Workshop @ ISWC"
-  text: "A shor paper with a proposal spec to update RML to produce RDF 1.2 graphs was accepted to the 2nd International Workshop on Data  Management for Knowledge Graphs. Joint work with Julián Arenas-Guerrero, Olaf Hartig, and my masters student Sebastián Vergara."
+  text: "A short paper with a proposal spec to update RML to produce RDF 1.2 graphs was accepted to the 2nd International Workshop on Data Management for Knowledge Graphs. Joint work with Julián Arenas-Guerrero, Olaf Hartig, and my masters student Sebastián Vergara."
+  es:
+    title: "Artículo corto aceptado en el workshop DMKG @ ISWC"
+    text: "Nos aceptaron en el 2nd International Workshop on Data Management for Knowledge Graphs un artículo corto con una propuesta de especificación para actualizar RML de modo que produzca grafos RDF 1.2. Trabajo conjunto con Julián Arenas-Guerrero, Olaf Hartig y mi estudiante de magíster Sebastián Vergara."
 
 - date: "2026-08-06"
   title: My first UChile master's student defended her thesis
-  text: "Valentina Esteban, co-advised with the wonderful Ivana Bachman, defended her thesis on GNN-based prediction of Autonomous System relationship types, and graduated with the highest mark! Congrats, Valentina."
+  text: "Valentina Esteban, co-advised with the wonderful Ivana Bachmann, defended her thesis on GNN-based prediction of Autonomous System relationship types, and graduated with the highest mark! Congrats, Valentina."
+  es:
+    title: "Mi primera estudiante de magíster en la U. de Chile defendió su tesis"
+    text: "Valentina Esteban, a quien guié junto a la maravillosa Ivana Bachmann, defendió su tesis sobre predicción de tipos de relación entre Sistemas Autónomos basada en GNN, ¡y se graduó con la nota máxima! Felicitaciones, Valentina."
 
 - date: "2026-08-04"
   title: ISWC Industry Track paper accepted
   text: "Our short article describing [Maqui.ai](http://maqui.ai) was accepted to the Industry Track of ISWC 2026. Maqui is an IMFD start-up that helps users find and navigate the legal bodies that apply to a given problem by combining a legal knowledge graph with graph-augmented retrieval-augmented generation."
+  es:
+    title: "Artículo aceptado en el Industry Track de ISWC"
+    text: "Nuestro artículo corto que describe [Maqui.ai](http://maqui.ai) fue aceptado en el Industry Track de ISWC 2026. Maqui es una start-up del IMFD que ayuda a sus usuarios a encontrar y navegar los cuerpos legales que aplican a un problema dado, combinando un grafo de conocimiento legal con generación aumentada por recuperación sobre grafos (GraphRAG)."
 
 - date: "2026-07-17"
   title: ISWC paper accepted
   text: "Our article *froGQL: Worst-Case Optimal Joins and Type-Driven Optimization for Lightweight GQL* was accepted to the Resources Track of the 25th International Semantic Web Conference. I will be presenting it in Bari, Italy, in October."
+  es:
+    title: "Artículo aceptado en ISWC"
+    text: "Nuestro artículo *froGQL: Worst-Case Optimal Joins and Type-Driven Optimization for Lightweight GQL* fue aceptado en el Resources Track de la 25th International Semantic Web Conference. Lo voy a presentar en Bari, Italia, en octubre."
 
 - date: "2026-06-08"
   title: Fondef IDeA I+D adjudicated
   text: "Under the direction of Eduardo Graells, we will be developing [Colibrí](https://comunicaciones.dcc.uchile.cl/news/1210-investigadores-del-dcc-se-adjudican-proyecto-idea-id-2026/): a platform for data analysis and visualization for the Municipality of Independencia."
+  es:
+    title: "Nos adjudicamos un Fondef IDeA I+D"
+    text: "Bajo la dirección de Eduardo Graells, vamos a desarrollar [Colibrí](https://comunicaciones.dcc.uchile.cl/news/1210-investigadores-del-dcc-se-adjudican-proyecto-idea-id-2026/): una plataforma de análisis y visualización de datos para la Municipalidad de Independencia."
 
 - date: "2026-06-01"
   title: I'm joining the Department of Computer Science (DCC)!
   text: "As of today, I am joining the DCC of Universidad de Chile as an Assistant Professor. This complements my current position at the Data and Artificial Intelligence Initiative of the same university. You can read more [here](https://comunicaciones.dcc.uchile.cl/news/1211-investigador-sebastian-ferrada-se-incorpora-como-academico-dccidia/) (in Spanish)."
+  es:
+    title: "¡Me incorporo al Departamento de Ciencias de la Computación (DCC)!"
+    text: "Desde hoy me incorporo al DCC de la Universidad de Chile como Profesor Asistente, lo que complementa mi cargo actual en la Iniciativa de Datos e Inteligencia Artificial de la misma universidad. Puedes leer más [aquí](https://comunicaciones.dcc.uchile.cl/news/1211-investigador-sebastian-ferrada-se-incorpora-como-academico-dccidia/)."
 
 - date: "2026-03-25"
   title: Editorial board member
   text: "I was invited to join the Editorial Board of the Semantic Web Journal. I am very honoured!"
+  es:
+    title: "Miembro de comité editorial"
+    text: "Me invitaron a integrar el Comité Editorial del Semantic Web Journal. ¡Es un gran honor!"

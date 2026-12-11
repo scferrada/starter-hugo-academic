@@ -9,6 +9,13 @@
 # Comunicaciones DCC note on Loica). Original uchile.cl pieces and Radio
 # U. de Chile are in.
 
+- date: "2026-12-10"
+  title: "¿Qué es el «neuralese»? La explicación detrás del lenguaje de los agentes de IA"
+  outlet: "*Universo al Día*, Radio Universo"
+  text: "Radio interview hosted by Octavia Rivas and Iván Núñez on the remarks by Microsoft president Brad Smith about «neuralese», the language AI agents would be starting to use to talk to each other. The link is the station's note, with the audio of the interview."
+  media: audio
+  url: "https://universo.cl/programas/universo-al-dia/que-es-el-neuralese-la-explicacion-detras-del-lenguaje-de-los-agentes-de-ia/"
+
 - date: "2026-11-27"
   title: "Hackeos con inteligencia artificial"
   outlet: "*Buena Costumbre Prime*, Radio Metropolitan (Concepción)"

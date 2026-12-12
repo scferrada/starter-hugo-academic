@@ -22,6 +22,15 @@
   media: audio
   url: "https://universo.cl/programas/universo-al-dia/que-es-el-neuralese-la-explicacion-detras-del-lenguaje-de-los-agentes-de-ia/"
 
+- date: "2026-11-30"
+  title: "SpaceX lanzará un millón de satélites para IA y desata alarma en la comunidad astronómica"
+  outlet: "*24 Horas*, TVN"
+  text: "TV news report on the US authorisation for SpaceX to put a million satellites in orbit as AI data centers, and the alarm it raised among astronomers. I was interviewed for the piece; my part starts at 1:49 in the YouTube video of the report."
+  es:
+    text: "Nota del noticiero sobre la autorización de Estados Unidos a SpaceX para poner en órbita un millón de satélites como centros de datos para IA, y la alarma que provocó entre los astrónomos. Me entrevistaron para la nota; mi intervención empieza en el minuto 1:49 del video de la nota en YouTube."
+  media: video
+  url: "https://www.youtube.com/watch?v=ylt_cMnjt4k&t=109s"
+
 - date: "2026-11-27"
   title: "Hackeos con inteligencia artificial"
   outlet: "*Buena Costumbre Prime*, Radio Metropolitan (Concepción)"

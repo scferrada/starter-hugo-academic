@@ -8,7 +8,7 @@ tags:
 date: "2026-07-01T00:00:00Z"
 
 image:
-  caption: ''
+  caption: 'Projected change 2024–2030 in the 26 neighbourhood units of Independencia: children aged 0–3 (left) and people aged 60+ living alone (right).'
   focal_point: Smart
 ---
 

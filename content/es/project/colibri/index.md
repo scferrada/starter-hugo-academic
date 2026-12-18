@@ -1,5 +1,6 @@
 ---
-# Versión en español de content/project/colibri/index.md.
+# Versión en español de content/project/colibri/index.md. La imagen
+# (featured) se hereda de la carpeta en inglés.
 title: "COLIBRÍ: Colaboración Integrada para Barrios Resilientes e Inteligentes"
 summary: Investigador. FONDEF IDeA I+D N.º ID26I10041, financiado por ANID. Director Eduardo Graells-Garrido. Julio de 2026 – julio de 2028.
 tags:
@@ -9,7 +10,7 @@ tags:
 date: "2026-07-01T00:00:00Z"
 
 image:
-  caption: ''
+  caption: 'Cambio proyectado 2024–2030 en las 26 unidades vecinales de Independencia: niños de 0 a 3 años (izquierda) y personas de 60 años o más que viven solas (derecha).'
   focal_point: Smart
 ---
 

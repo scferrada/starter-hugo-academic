@@ -1,11 +1,11 @@
 ---
 title: Knowledge Graph Extraction from Tabular Sources
-summary: Fondecyt Iniciación 2025, funded by ANID.
+summary: Principal Investigator. Fondecyt Iniciación No. 11251322, funded by ANID. April 2025 – March 2028.
 tags:
   - Graph Databases
   - Database Interoperability
   - Relational Databases
-date: "2025-01-01T00:00:00Z"
+date: "2025-04-01T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).
 #external_link: https://example.org

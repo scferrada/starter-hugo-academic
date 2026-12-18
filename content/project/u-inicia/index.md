@@ -1,6 +1,6 @@
 ---
 title: Developing Artificial Intelligence Processes in Graph Databases
-summary: U-Inicia project, funded by the Vice-Rectorate for Research and Development of Universidad de Chile.
+summary: Principal Investigator. U-Inicia 2024, funded by the Vice-Rectorate for Research and Development of Universidad de Chile. October 2024 – January 2027.
 tags:
   - Machine Learning
   - Graph Databases
@@ -24,7 +24,6 @@ url_video: ''
 #   Simply enter your slide deck's filename without extension.
 #   E.g. `slides = "example-slides"` references `content/slides/example-slides.md`.
 #   Otherwise, set `slides = ""`.
-slides: example
 ---
 
 The goal of this project is to define AI processes as operators of graph databases, both logically and physically. Defining logical operators means adding AI processes to the algebra of query languages, and defining their semantics, their algebraic properties and their interaction with the other operators of the language, for compatibility and optimization. Defining physical operators means designing and analyzing the algorithms that implement the logical operations, so that they run efficiently and effectively over massive data stored in secondary memory (disk).

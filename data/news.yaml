@@ -3,6 +3,20 @@
 # item without `es:` shows in English on the Spanish site too, so add both
 # when adding news.
 
+- date: "2026-12-14"
+  title: "Geraldyn Pérez graduated from the Master in Data Science"
+  text: "Geraldyn Pérez defended her thesis on recommendation models for social networks of university mathematics teachers, co-advised with Helena Montenegro and Sebastián Ríos, and graduated from the Master in Data Science with a double degree in Industrial Engineering. Congrats, Geraldyn!"
+  es:
+    title: "Geraldyn Pérez se graduó del Magíster en Ciencia de Datos"
+    text: "Geraldyn Pérez defendió su tesis sobre modelos de recomendación para redes sociales de profesores universitarios de matemática, co-guiada con Helena Montenegro y Sebastián Ríos, y se graduó del Magíster en Ciencia de Datos con doble titulación en Ingeniería Civil Industrial. ¡Felicitaciones, Geraldyn!"
+
+- date: "2026-09-24"
+  title: "Rodrigo Molina graduated from the Master in Data Science"
+  text: "Rodrigo Molina defended his thesis, co-advised with Roxana Chiappa (Universidad de Tarapacá), on representing the academic trajectories of ANID doctoral scholarship holders as a knowledge graph, and graduated from the Master in Data Science. His work was later presented at AMW 2026 and [covered by FCFM news](https://ingenieria.uchile.cl/noticias/248515/investigacion-u-de-chile-detecta-brechas-en-becarios-de-doctorado-anid). Congrats, Rodrigo!"
+  es:
+    title: "Rodrigo Molina se graduó del Magíster en Ciencia de Datos"
+    text: "Rodrigo Molina defendió su tesis, co-guiada con Roxana Chiappa (Universidad de Tarapacá), sobre la representación como grafo de conocimiento de las trayectorias académicas de los becarios de doctorado de ANID, y se graduó del Magíster en Ciencia de Datos. Su trabajo se presentó después en AMW 2026 y [salió en las noticias de la FCFM](https://ingenieria.uchile.cl/noticias/248515/investigacion-u-de-chile-detecta-brechas-en-becarios-de-doctorado-anid). ¡Felicitaciones, Rodrigo!"
+
 - date: "2026-09-14"
   title: "Three short papers from my masters students accepted at AMW 2026"
   text: "Together with four of my masters students: Rodrigo Molina, Benito Fuentes, Sebastián Vergara and Valentina Esteban we got three short papers accepted to the 17th Alberto Mendelzon International Workshop on Foundations of Data Management. A nice venue for global top-tier scientific exchange here in Sudamerica. My students will be presenting at the event in Arequipa, Perú in November."

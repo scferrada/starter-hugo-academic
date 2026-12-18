@@ -2,7 +2,7 @@
 # Versión en español de content/project/u-inicia/index.md. La imagen
 # (featured) se hereda de la carpeta en inglés.
 title: Desarrollo de Procesos de Inteligencia Artificial en Bases de Datos de Grafos
-summary: Proyecto U-Inicia, financiado por la Vicerrectoría de Investigación y Desarrollo de la U. de Chile.
+summary: Investigador Responsable. U-Inicia 2024, financiado por la Vicerrectoría de Investigación y Desarrollo de la U. de Chile. Octubre de 2024 – enero de 2027.
 tags:
   - Aprendizaje de Máquinas
   - Bases de Datos de Grafos
@@ -26,7 +26,6 @@ url_video: ''
 #   Simply enter your slide deck's filename without extension.
 #   E.g. `slides = "example-slides"` references `content/slides/example-slides.md`.
 #   Otherwise, set `slides = ""`.
-slides: example
 ---
 
 El objetivo de este proyecto es definir procesos de IA como operadores de las bases de datos de grafo, tanto de manera lógica como física. La definición de operadores lógicos implica agregar procesos de IA al álgebra de los lenguajes de consulta, definir su semántica, sus propiedades algebraicas y su interacción con los otros operadores del lenguaje para su compatibilidad y optimización. La definición de operares físicos implica el diseño y análisis de los algoritmos que implementan las operaciones lógicas, de manera que se ejecuten de forma eficiente y efectiva sobre datos masivos que se encuentran almacenados en memoria secundaria (disco).

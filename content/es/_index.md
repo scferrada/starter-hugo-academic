@@ -45,7 +45,7 @@ sections:
           - project
     design:
       columns: '2'
-      view: card
+      view: compact
   - block: collection
     id: promotion
     content:

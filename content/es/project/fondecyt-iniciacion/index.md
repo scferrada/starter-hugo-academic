@@ -2,12 +2,12 @@
 # Versión en español de content/project/fondecyt-iniciacion/index.md. La
 # imagen (featured) se hereda de la carpeta en inglés.
 title: Knowledge Graph Extraction from Tabular Sources
-summary: Fondecyt Iniciación 2025, financiado por ANID.
+summary: Investigador Responsable. Fondecyt Iniciación N.º 11251322, financiado por ANID. Abril de 2025 – marzo de 2028.
 tags:
   - Bases de Datos de Grafos
   - Interoperabilidad de Bases de Datos
   - Bases de Datos Relacionales
-date: "2025-01-01T00:00:00Z"
+date: "2025-04-01T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).
 #external_link: https://example.org

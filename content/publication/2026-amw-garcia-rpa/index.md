@@ -52,8 +52,6 @@ featured: false
 # - name: Custom Link
 #   url: http://example.org
 
-# No PDF yet: it gets added (as 2026-amw-garcia-rpa.pdf in this folder) once the
-# proceedings are out on CEUR.
 url_pdf: ''
 url_code: ''
 url_dataset: ''

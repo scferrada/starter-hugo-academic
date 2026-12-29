@@ -16,6 +16,15 @@
 # The 24 Horas (TVN) report of 2026-11-30 on SpaceX's space data centers is
 # left out on purpose (removed 2026-12-17); do not add it back.
 
+- date: "2026-12-27"
+  title: "¿Sin regulaciones? Data centers tendrían carta blanca para instalarse en Chile"
+  outlet: "Diario y Radio Universidad de Chile"
+  text: "Feature article by Fernanda Araneda on the environmental regulation of data centers in Chile: whether the current legal framework gives companies free rein to build without environmental impact studies. Quoted on the qualitative grounds the SEA can still invoke and on data-center water use."
+  es:
+    text: "Reportaje de Fernanda Araneda sobre la regulación ambiental de los centros de datos en Chile: si el marco legal actual les da carta blanca para instalarse sin estudios de impacto ambiental. Citado sobre las causales cualitativas que el SEA puede revisar y sobre el uso de agua."
+  media: article
+  url: "https://radio.uchile.cl/2026/12/27/sin-regulaciones-data-centers-tendrian-carta-blanca-para-instalarse-en-chile/"
+
 - date: "2026-12-10"
   title: "¿Qué es el «neuralese»? La explicación detrás del lenguaje de los agentes de IA"
   outlet: "*Universo al Día*, Radio Universo"

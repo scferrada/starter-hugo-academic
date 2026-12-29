@@ -3,6 +3,13 @@
 # item without `es:` shows in English on the Spanish site too, so add both
 # when adding news.
 
+- date: "2026-12-01"
+  title: "Associate editor of CEUR Workshop Proceedings"
+  text: "I joined the editorial board of [CEUR Workshop Proceedings](https://ceur-ws.org/) as an associate editor. CEUR is an open-access publication service that has been key to the dissemination of computer science research for over 25 years, hosting proceedings of workshops, tutorials and doctoral consortia alongside major conferences. Glad to contribute to this effort!"
+  es:
+    title: "Editor asociado de CEUR Workshop Proceedings"
+    text: "Me incorporé al comité editorial de [CEUR Workshop Proceedings](https://ceur-ws.org/) como editor asociado. CEUR es un servicio de publicación de acceso abierto que ha sido clave para la difusión de la investigación en ciencias de la computación por más de 25 años, albergando actas de workshops, tutoriales y consorcios doctorales junto a las principales conferencias del área. ¡Contento de poder contribuir!"
+
 - date: "2026-12-14"
   title: "Geraldyn Pérez graduated from the Master in Data Science"
   text: "Geraldyn Pérez defended her thesis on recommendation models for social networks of university mathematics teachers, co-advised with Helena Montenegro and Sebastián Ríos, and graduated from the Master in Data Science with a double degree in Industrial Engineering. Congrats, Geraldyn!"

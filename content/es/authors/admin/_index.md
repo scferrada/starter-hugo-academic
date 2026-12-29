@@ -29,14 +29,14 @@ social:
     icon_pack: ai
     link: uploads/resume.pdf
 organizations:
-  - name: Instituto Milenio Fundamentos de los Datos
-    url: http://imfd.cl
-  - name: Centro Nacional de Inteligencia Artificial
-    url: https://cenia.cl
-  - name: Iniciativa de Datos e Inteligencia Artificial
-    url: http://idia.uchile.cl
   - name: Departamento de Ciencias de la Computación
     url: http://dcc.uchile.cl/
+  - name: Iniciativa de Datos e Inteligencia Artificial
+    url: http://idia.uchile.cl
+  - name: Instituto Milenio Fundamentos de los Datos
+    url: http://imfd.cl
+  - name: Centro de Modelamiento Matemático
+    url: http://cmm.uchile.cl
   - name: Universidad de Chile
     url: https://www.uchile.cl/
 education:
@@ -60,8 +60,8 @@ title: Sebastián Ferrada
 first_name: Sebastián
 email: ""
 ---
-Soy Sebastián, Profesor Asistente de la [Iniciativa de Datos e Inteligencia Artificial](http://idia.uchile.cl) y del [Departamento de Ciencias de la Computación](http://dcc.uchile.cl) de la Universidad de Chile, donde investigo sobre grafos de conocimiento: su extracción, su gestión y su uso para consultas, navegación y aplicaciones de inteligencia artificial. También soy Investigador Joven del Instituto Milenio Fundamentos de los Datos ([IMFD](http://imfd.cl)) y Colaborador Asociado del Centro Nacional de Inteligencia Artificial ([CENIA](http://cenia.cl)).
+Soy Sebastián, Profesor Asistente de la [Iniciativa de Datos e Inteligencia Artificial](http://idia.uchile.cl) y del [Departamento de Ciencias de la Computación](http://dcc.uchile.cl) de la Universidad de Chile, donde investigo sobre grafos de conocimiento: su extracción, su gestión y su uso para consultas, navegación y aplicaciones de inteligencia artificial. También soy Investigador Joven del [Instituto Milenio Fundamentos de los Datos](http://imfd.cl) (IMFD) e Investigador Asociado del [Centro de Modelamiento Matemático](http://cmm.uchile.cl) (CMM).
 
-Antes fui investigador de postdoctorado en el Departamento de Ciencias de la Computación de la Universidad de Chile y, antes de eso, en el Departamento de Ciencias de la Computación y de la Información de la Universidad de Linköping, Suecia. Obtuve mi doctorado en la Universidad de Chile en 2021, proponiendo un algoritmo de self-similarity join y nuevos operadores de similarity join y de clustering para SPARQL. Durante el magíster creé [IMGpedia](http://imgpedia.dcc.uchile.cl), un grafo de conocimiento multimedia a gran escala que obtuvo el primer lugar en el 25.º Concurso Latinoamericano de Tesis de Magíster (CLEI 2018).
+Antes fui investigador de postdoctorado en la Universidad de Chile y en la Universidad de Linköping, Suecia. Obtuve mi doctorado en la Universidad de Chile en 2021, proponiendo un algoritmo de self-similarity join y nuevos operadores de similarity join y de clustering para SPARQL. Durante el magíster creé [IMGpedia](http://imgpedia.dcc.uchile.cl), un grafo de conocimiento multimedia a gran escala que obtuvo el primer lugar en el 25.º Concurso Latinoamericano de Tesis de Magíster (CLEI 2018).
 
-Integro los comités editoriales de la revista de acceso abierto [Transactions on Graph Data and Knowledge](https://www.dagstuhl.de/en/publishing/series/details/tgdk) y del [Semantic Web Journal](http://www.semantic-web-journal.net). Actualmente dirijo un proyecto Fondecyt sobre extracción de grafos de conocimiento desde fuentes tabulares. Mi trabajo ha recibido varios premios, entre ellos el Best Paper de CoopIS 2023 y, en ISWC 2017, el Best Student Paper (Resources Track) y el Best Poster.
+Integro los comités editoriales de [Transactions on Graph Data and Knowledge](https://www.dagstuhl.de/en/publishing/series/details/tgdk), el [Semantic Web Journal](http://www.semantic-web-journal.net) y [CEUR Workshop Proceedings](https://ceur-ws.org/). Dirijo un proyecto Fondecyt sobre extracción de grafos de conocimiento desde fuentes tabulares. Mi trabajo ha recibido varios premios, entre ellos el Best Paper de CoopIS 2023 y, en ISWC 2017, el Best Student Paper (Resources Track) y el Best Poster.
